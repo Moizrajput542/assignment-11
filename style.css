@@ -1,0 +1,79 @@
+
+.boxA{
+    
+    width: 200px;
+    height: 150px;
+    background-color: lightblue;
+    border: solid black;
+    text-align: center;
+    
+}
+
+.boxB{
+
+   width: 50%;
+   height: 100px;
+   background-color: lightgreen;
+   border: solid black;
+   text-align: center;
+
+}
+
+.container{
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.parent{
+
+    font-size: 20px;
+}
+
+.child{
+
+    font-size: 1.5em;
+}
+
+.child2{
+
+    font-size: 2rem ;
+}
+
+.bigbox{
+
+width: 50vw;
+height: 30vh;
+border: solid black;
+background-color: peachpuff;
+font-size: 5vmin;
+text-align: center;
+margin-top: 3vmax;
+
+}
+
+
+.imagebox{
+
+width:90%;
+max-width: 300px;
+height: auto;
+max-height: 200px;
+border: solid black;
+background-color: lightgray;
+margin-top: 10px;
+
+}
+
+.character{
+
+width: 50ch;
+font-size: 16px;
+background-color: #f9f9f9;
+padding: 10px;
+margin-top: 10px;
+
+}
+
